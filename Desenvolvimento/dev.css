@@ -1,15 +1,9 @@
 body{
     background-color: #bca3c9;
 }
-div.catalogo {
+.catalogo {
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
-}
-
-div.produto {
-    border: 1px solid #f283ec;
-    padding: 10px;
-    width: calc(33.333% - 20px);
-    font-color: #f283ec;
+    color: #FFFFFF;
 }
