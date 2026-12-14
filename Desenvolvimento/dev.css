@@ -1,9 +1,21 @@
 body{
     background-color: #bca3c9;
 }
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
 .catalogo {
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
     color: #FFFFFF;
+    font-family: 'Cormorant Garamond', serif;
+}
+.produto p {
+    font-family: 'Lato', sans-serif;
+    font-weight: 700;
+    font-size: 18px;
 }
