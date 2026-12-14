@@ -14,6 +14,7 @@ body{
     gap: 20px;
     color: #FFFFFF;
     font-family: 'Cormorant Garamond', serif;
+    justify-content: center;
 }
 .produto p {
     font-family: 'Lato', sans-serif;
@@ -26,6 +27,9 @@ body{
     padding: 16px;
     text-align: center;
     border: 1px solid rgba(255, 255, 255, 0.5);
+    width: 100%;
+    max-width: 320px;
+    box-sizing: border-box;
 }
 .produto img {
     border-radius: 16px;
@@ -39,4 +43,33 @@ button {
     height: 28px;
     cursor: pointer;
     border: 1px solid #FFFFFF;
+}
+dialog {
+    width: 300px;
+    padding: 24px;
+    background-color: #bca3c9;
+    color: #FFFFFF;
+    border: 1px solid #FFFFFF;
+    border-radius: 16px;
+    text-align: center;
+    font-family: 'Lato', sans-serif;
+}
+
+dialog::backdrop {
+    background-color: rgba(238, 235, 235, 0.6);
+}
+
+dialog button {
+    width: auto;
+    height: auto;
+    padding: 8px 16px;
+    border-radius: 8px;
+}
+
+#resumo {
+    white-space: pre-line;
+}
+
+.carrinho {
+    cursor: pointer;
 }

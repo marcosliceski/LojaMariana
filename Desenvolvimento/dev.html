@@ -9,6 +9,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Montserrat&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
 <div class="logo">
@@ -16,7 +17,7 @@
     <a href="https://www.instagram.com/amorajoiasm" target="_blank">
         <img src="imagens/redes/instagram.png" alt="Instagram da Amora Joias" width="40">
     </a>
-    <img src="imagens/produtos/carrinho.png" alt="Carrinho de Compras" width="30">
+    <img class="carrinho" src="imagens/produtos/carrinho.png" alt="Carrinho de Compras" width="30" onclick="abrirCarrinho()">
 </div>
 
     <div class="catalogo">
@@ -53,6 +54,13 @@
             <button onclick="alterarQuantidade('quantidade-pulseira', 1)">+</button>
         </div>
     </div>
+<dialog id="janela-carrinho">
+    <h2>Resumo do pedido</h2>
+    <p id="resumo"></p>
+    <p id="total"></p>
+    <button onclick="fazerPedido()">Fazer pedido</button>
+    <button onclick="fecharCarrinho()">Fechar</button>
+</dialog>
 
 </body>
 </html>
