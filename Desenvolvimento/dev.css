@@ -1,3 +1,6 @@
+body{
+    background-color: #bca3c9;
+}
 div.catalogo {
     display: flex;
     flex-wrap: wrap;
