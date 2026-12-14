@@ -73,3 +73,8 @@ dialog button {
 .carrinho {
     cursor: pointer;
 }
+#janela-carrinho img {
+    display: block;
+    margin: 0 auto 8px; /* Centraliza e reduz o espaço embaixo */
+    height: auto;
+}
