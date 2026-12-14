@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Amora Joias: Catálogo</title>
     <link rel="stylesheet" href="dev.css">
+    <script src="dev.js"></script>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Montserrat&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
 </head>
@@ -15,20 +16,30 @@
     <a href="https://www.instagram.com/amorajoiasm" target="_blank">
         <img src="imagens/redes/instagram.png" alt="Instagram da Amora Joias" width="40">
     </a>
+    <img src="imagens/produtos/carrinho.png" alt="Carrinho de Compras" width="40">
 </div>
 
     <div class="catalogo">
         <div class="produto">
             <h2>Colar de Prata</h2>
             <p>R$ 150,00</p>
+            <button onclick="alterarQuantidade('quantidade-colar', -1)">-</button>
+            <span id="quantidade-colar">0</span>
+            <button onclick="alterarQuantidade('quantidade-colar', 1)">+</button>
         </div>
         <div class="produto">
             <h2>Anel de Ouro</h2>
             <p>R$ 300,00</p>
+            <button onclick="alterarQuantidade('quantidade-anel', -1)">-</button>
+            <span id="quantidade-anel">0</span>
+            <button onclick="alterarQuantidade('quantidade-anel', 1)">+</button>
         </div>
         <div class="produto">
             <h2>Brincos de Diamante</h2>
             <p>R$ 500,00</p>
+            <button onclick="alterarQuantidade('quantidade-brincos', -1)">-</button>
+            <span id="quantidade-brincos">0</span>
+            <button onclick="alterarQuantidade('quantidade-brincos', 1)">+</button>
         </div>
     </div>
 
