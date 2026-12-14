@@ -6,6 +6,7 @@ body{
     justify-content: center;
     align-items: center;
     gap: 16px;
+    margin-bottom: 40px;
 }
 .catalogo {
     display: flex;
@@ -18,4 +19,24 @@ body{
     font-family: 'Lato', sans-serif;
     font-weight: 700;
     font-size: 18px;
+}
+.produto {
+    border: 1px solid #FFFFFF;
+    border-radius: 12px;
+    padding: 16px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+.produto img {
+    border-radius: 16px;
+}
+button {
+    background-color: transparent;
+    color: #f8eeee;
+    border: 1px solid #9c4689;
+    border-radius: 27%;
+    width: 28px;
+    height: 28px;
+    cursor: pointer;
+    border: 1px solid #FFFFFF;
 }
