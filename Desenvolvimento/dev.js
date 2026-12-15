@@ -9,10 +9,10 @@ function alterarQuantidade(id, valor) {
     campo.textContent = quantidade;
 }
 const produtos = [
-    { id: 'quantidade-colar', nome: 'Colar de Prata com Pedra', preco: 150 },
-    { id: 'quantidade-anel', nome: 'Anel de Ouro com Pedras', preco: 300 },
-    { id: 'quantidade-brincos', nome: 'Brincos de Prata Brilhante', preco: 500 },
-    { id: 'quantidade-pulseira', nome: 'Pulseira de Prata', preco: 400 }
+    { id: 'quantidade-colar', nome: 'Colar de Prata com Pedra', preco: 150, imagem: 'imagens/produtos/colarprata.png' },
+    { id: 'quantidade-anel', nome: 'Anel de Ouro com Pedras', preco: 300, imagem: 'imagens/produtos/anelouro.png' },
+    { id: 'quantidade-brincos', nome: 'Brincos de Prata Brilhante', preco: 500, imagem: 'imagens/produtos/brincospratabrilho.png' },
+    { id: 'quantidade-pulseira', nome: 'Pulseira de Prata', preco: 400, imagem: 'imagens/produtos/pulseiradeprata.png' }
 ];
 
 function formatar(valor) {
@@ -28,12 +28,12 @@ function abrirCarrinho() {
 
         if (quantidade > 0) {
             const subtotal = quantidade * produto.preco;
-            resumo += quantidade + 'x ' + produto.nome + ': ' + formatar(subtotal) + '\n';
+            resumo += '<div class="item">' + '<img src="' + produto.imagem + '" width="60">'+ '<div>' + produto.nome + '<br>Quantidade: ' + quantidade + '</div>' + '</div>';
             total += subtotal;
         }
     }
 
-    document.getElementById('resumo').textContent = resumo || 'Seu carrinho está vazio.';
+    document.getElementById('resumo').innerHTML = resumo || 'Seu carrinho está vazio.';
     document.getElementById('total').textContent = 'Total: ' + formatar(total);
     document.getElementById('janela-carrinho').showModal();
 }

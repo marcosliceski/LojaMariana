@@ -1,5 +1,8 @@
 body{
     background-color: #bca3c9;
+    background-image: radial-gradient(circle at top left, #d9c6e2, transparent 60%);
+    min-height: 100vh;
+    background-attachment: fixed;
 }
 .logo {
     display: flex;
@@ -7,6 +10,16 @@ body{
     align-items: center;
     gap: 16px;
     margin-bottom: 40px;
+}
+.folha {
+    position: fixed;
+    top: 0;
+    left: 0;        
+    width: 100%;
+    height: 100%;
+    opacity: 0.1;
+    z-index: -1;
+    pointer-events: none;
 }
 .catalogo {
     display: flex;
@@ -30,6 +43,8 @@ body{
     width: 100%;
     max-width: 320px;
     box-sizing: border-box;
+    box-shadow: 0 8px 20px rgba(61, 35, 73, 0.2);
+    backdrop-filter: blur(8px);
 }
 .produto img {
     border-radius: 16px;
@@ -73,8 +88,21 @@ dialog button {
 .carrinho {
     cursor: pointer;
 }
-#janela-carrinho img {
-    display: block;
-    margin: 0 auto 8px; /* Centraliza e reduz o espaço embaixo */
-    height: auto;
+#janela-carrinho > img {
+    width: 100%;
+    height: 90px;
+    object-fit: cover;
+}
+
+.item {
+     display: flex;
+     align-items: center;
+     gap: 12px;
+     margin-bottom: 12px;
+}
+.item img {
+   width: 65px;
+   height: 65px;
+   object-fit: cover;
+   border-radius: 6px;
 }
