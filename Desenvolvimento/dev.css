@@ -17,7 +17,7 @@ body{
     left: 0;        
     width: 100%;
     height: 100%;
-    opacity: 0.1;
+    opacity: 0.3;
     z-index: -1;
     pointer-events: none;
 }
@@ -105,4 +105,31 @@ dialog button {
    height: 65px;
    object-fit: cover;
    border-radius: 6px;
+}
+
+@media (max-width: 600px) { \\telas especificas para celular
+    .logo {
+        flex-wrap: wrap;
+        margin-bottom: 24px;
+    }
+
+    .logo > img:first-child {
+        flex-basis: 100%;
+        height: 150px;
+        object-fit: contain;
+    }
+
+    .produto {
+        max-width: 280px;
+        padding: 12px;
+    }
+
+    .produto h2 {
+        font-size: 20px;
+        margin: 8px 0;
+    }
+
+    .produto img {
+        width: 160px;
+    }
 }
