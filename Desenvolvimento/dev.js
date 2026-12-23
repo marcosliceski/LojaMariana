@@ -1,3 +1,9 @@
+const { createClient } = supabase;
+const banco = createClient(
+    'https://jpvyhtcfqzkyhkvqsfti.supabase.co',
+    'sb_publishable_LlGqyDwV5b4_XDQM9CHEMQ_K85Q_zXF'
+);
+
 function alterarQuantidade(id, valor) {
     const campo = document.getElementById(id);
     let quantidade = Number(campo.textContent) + valor;
@@ -53,4 +59,8 @@ function fazerPedido() {
 
     const mensagem = 'Olá! Gostaria de fazer este pedido:\n' + resumo + total;
     window.open('https://wa.me/554896486561?text=' + encodeURIComponent(mensagem), '_blank');
+}
+
+function criarCard(produto) {
+return '<div class="produto">' + '<h2>' + produto.nome + '</h2>' + '<img src="' + produto.imagem + '" alt="' + produto.nome + '" width="200">' + '</div>';
 }
